@@ -12,7 +12,7 @@ Play lyric-style videos on a 0.96" SSD1306 OLED with an ESP32. Auto-zoom text, b
 ![Python](https://img.shields.io/badge/converter-Python%203-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-Built by **[TechTadka360](https://www.youtube.com/@techtadka360)** · [GitHub @Mr-soumik](https://github.com/Mr-soumik)
+Built by **[TechTadka360](https://youtube.com/@techtadka360official?si=HCETatjpMbLT4g3x)** · [GitHub @Mr-soumik](https://github.com/Mr-soumik)
 
 </div>
 
